@@ -1,5 +1,8 @@
+/* Общие стили страницы. Файл раньше назывался style.css,
+   переименовал его командой git mv в ветке dev. */
+
 body {
-  margin: 0;
-  font-family: sans-serif;
-  background: #f5f5f5;
+  margin: 0;               /* убираю отступы по краям окна */
+  font-family: sans-serif; /* простой шрифт без засечек */
+  background: #f5f5f5;     /* светлый фон, добавил в ветке dev */
 }
